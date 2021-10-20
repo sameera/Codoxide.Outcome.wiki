@@ -11,7 +11,7 @@ public Outcome<int> Add(int a, int b)
 ```
 
 Invoking `Add(10, 5) would result in an `Outcome<int>` that has the following properties:
-```
+```C#
 IsSuccessful = true
 Result = 15
 Failure = Null
