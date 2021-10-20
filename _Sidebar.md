@@ -1,3 +1,3 @@
-# Introduction
+# [Introduction](Home)
 # I want to...
-* Return an Outcome from my function
+* [Return an Outcome from my function](Return-an-Outcome-from-my-function)
