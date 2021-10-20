@@ -1,0 +1,1 @@
+A failed operation should return a "failed outcome". This is signaled by a `false` `Outcome<T>.IsSuccessful` property.
